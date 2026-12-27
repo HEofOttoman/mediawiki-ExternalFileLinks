@@ -4,5 +4,5 @@
 			"HEofOttoman"
 		]
 	},
-	"externalfilelinks-desc": "This is an example extension"
+	"externalfilelinks-desc": "Allows MediaWiki to use external image links in native [[File:imagenameorurl|options|caption]] syntax to display external images as though they were local images."
 }
