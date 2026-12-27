@@ -1,17 +1,18 @@
 {
-	"name": "BoilerPlate",
+	"name": "ExternalFileLinks",
+	"version": "0.0.0",
 	"author": [
-		"Your Name"
+		"HEofOttoman"
 	],
-	"url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:BoilerPlate",
-	"descriptionmsg": "boilerplate-desc",
+	"url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:ExternalFileLinks",
+	"descriptionmsg": "externalfilelinks-desc",
 	"license-name": "GPL-2.0-or-later",
 	"type": "other",
 	"requires": {
 		"MediaWiki": ">= 1.45.0"
 	},
 	"AutoloadNamespaces": {
-		"MediaWiki\\Extension\\BoilerPlate\\": "src/"
+		"MediaWiki\\Extension\\ExternalFileLinks\\": "src/"
 	},
 	"config": {
 		"BoilerPlateEnableFoo": {
@@ -24,15 +25,15 @@
 		}
 	},
 	"HookHandlers": {
-		"BoilerPlateHooks": {
-			"class": "MediaWiki\\Extension\\BoilerPlate\\Hooks"
+		"ExternalFileLinksHooks": {
+			"class": "MediaWiki\\Extension\\ExternalFileLinks\\Hooks"
 		}
 	},
 	"Hooks": {
-		"BeforePageDisplay": "BoilerPlateHooks"
+		"BeforePageDisplay": "ExternalFileLinksHooks"
 	},
 	"MessagesDirs": {
-		"BoilerPlate": [
+		"ExternalFileLinks": [
 			"i18n"
 		]
 	},

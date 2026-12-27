@@ -1,6 +1,6 @@
 <?php
 
-namespace MediaWiki\Extension\BoilerPlate\Maintenance;
+namespace MediaWiki\Extension\ExternalFileLinks\Maintenance;
 
 use Maintenance;
 

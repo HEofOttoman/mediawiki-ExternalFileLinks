@@ -5,9 +5,10 @@
  * @file
  */
 
-namespace MediaWiki\Extension\BoilerPlate;
+namespace MediaWiki\Extension\ExternalFileLinks;
 
 use MediaWiki\Hook\BeforePageDisplayHook;
+// use MediaWiki\Hook\InternalParse; or something
 use MediaWiki\Html\Html;
 
 class Hooks implements BeforePageDisplayHook {

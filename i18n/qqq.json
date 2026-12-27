@@ -1,8 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Your Name"
+			"HEofOttoman"
 		]
 	},
-	"boilerplate-desc": "{{desc|name=BoilerPlate|url=https://www.mediawiki.org/wiki/Extension:BoilerPlate}}"
+	"externalfilelinks-desc": "{{desc|name=ExternalFileLinks|url=https://www.mediawiki.org/wiki/Extension:ExternalFileLinks}}"
 }

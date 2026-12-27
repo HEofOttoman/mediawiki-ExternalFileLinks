@@ -1,6 +1,6 @@
 <?php
 
-namespace MediaWiki\Extension\BoilerPlate\Tests;
+namespace MediaWiki\Extension\ExternalFileLinks\Tests;
 
 use MediaWiki\Config\HashConfig;
 use MediaWiki\Extension\BoilerPlate\Hooks;
