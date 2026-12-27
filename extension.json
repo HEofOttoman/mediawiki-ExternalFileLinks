@@ -1,6 +1,6 @@
 {
 	"name": "ExternalFileLinks",
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"author": [
 		"HEofOttoman"
 	],
@@ -30,7 +30,7 @@
 		}
 	},
 	"Hooks": {
-		"BeforePageDisplay": "ExternalFileLinksHooks"
+		"InternalParseBeforeLinks": "ExternalFileLinksHooks"
 	},
 	"MessagesDirs": {
 		"ExternalFileLinks": [
