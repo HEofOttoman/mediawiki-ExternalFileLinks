@@ -1,3 +1,17 @@
+# Extension:ExternalFileLinks
+A MediaWiki extension that allows MediaWiki to use externalimages alongside native [[File:imagename|options|caption]] syntax to display external images as though they were local images.
+
+## Installation
+1. Enable `$wgExternalImages = true;`
+2. Clone the repository into your MediaWiki extensions folder, or add it to your dockerfile.
+```
+cd extensions/
+git clone https://github.com/HEofOttoman/mediawiki-ExternalFileLinks.git extensions/ExternalFilelinks
+```
+3. Enable the extension. `wfLoadExtension( 'ExternalFileLinks' )`
+
+---
+
 This is a blank extension template. It doesn't really do anything on its own.
 It is intended to provide a boiler template for an actual MediaWiki extension.
 
