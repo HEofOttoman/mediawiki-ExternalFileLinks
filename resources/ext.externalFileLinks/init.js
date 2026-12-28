@@ -1,6 +1,10 @@
 /**
- * @class mw.boilerPlate
+ * @class mw.externalFileLinks
  * @singleton
  */
-mw.boilerPlate = {
+mw.externalFileLinks = {
 };
+
+$( () => {
+    
+})
