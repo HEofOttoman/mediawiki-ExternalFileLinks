@@ -14,7 +14,7 @@ use MediaWiki\Html\Html;
 
 // with https://www.mediawiki.org/wiki/Manual:Hooks/ParserBeforeInternalParse or https://www.mediawiki.org/wiki/Manual:Hooks/InternalParseBeforeLinks
 
-class Hooks implements BeforePageDisplayHook {
+class Hooks implements BeforePageDisplayHook, InternalParseBeforeLinksHook {
 
 	/** @inheritDoc */
 	public function onBeforePageDisplay( $out, $skin ): void {
@@ -24,11 +24,8 @@ class Hooks implements BeforePageDisplayHook {
 			$out->addHTML( Html::element( 'p', [], 'BoilerPlate was here' ) );
 		}
 	}
-
-}
-
-// class ExternalFileSyntaxHooks {
-class Hooks implements ExternalFileSyntaxHooks {
+// }
+// class Hooks implements ExternalFileSyntaxHooks {
 	public static function onParserBeforeInternalParse( Parser $parser, &$text, StripState $stripState ) {
 		// Match [[File:http(s)://...]] or [[Image:http(s)://...]]
 		$pattern = '/\[\[(?:File|Image):(https?:\/\/[^|\]]+)((?:\|[^\]]*)?)\]\]/i';
