@@ -26,7 +26,8 @@ class Hooks implements BeforePageDisplayHook, InternalParseBeforeLinksHook {
 	}
 // }
 // class Hooks implements ExternalFileSyntaxHooks {
-	public static function onParserBeforeInternalParse( Parser $parser, &$text, StripState $stripState ) {
+	public function onInternalParseBeforeLinks( $parser, &$text, $stripState ) {
+	// public static function onParserBeforeInternalParse( Parser $parser, &$text, StripState $stripState ) {
 		// Match [[File:http(s)://...]] or [[Image:http(s)://...]]
 		$pattern = '/\[\[(?:File|Image):(https?:\/\/[^|\]]+)((?:\|[^\]]*)?)\]\]/i';
 

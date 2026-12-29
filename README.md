@@ -1,4 +1,6 @@
 # Extension:ExternalFileLinks
+>![INFO]
+>Does not work for MediaWiki 1.47 because no parsoid support or sum
 A MediaWiki extension that allows MediaWiki to use externalimages alongside native [[File:imagename|options|caption]] syntax to display external images as though they were local images.
 
 ## Installation
